@@ -1,0 +1,38 @@
+{
+  "generado_por": "UAIN1008V Tema 1 — Preparacion de Datos",
+  "fecha_generacion": "2026-06-05 22:09",
+  "alumno": "GOYZUETA",
+  "tablas": [
+    {
+      "archivo": "ghg_emissions_clean.parquet",
+      "filas": 22216,
+      "cols": 17,
+      "fuente": "Global GHG Emissions",
+      "nota": "Emisiones globales de GEI limpias"
+    },
+    {
+      "archivo": "midagri_agro_clean.parquet",
+      "filas": 52,
+      "cols": 14,
+      "fuente": "MIDAGRI Agroindustriales",
+      "nota": "Datos agroindustriales de MIDAGRI limpios"
+    },
+    {
+      "archivo": "midagri_ganadero_clean.parquet",
+      "filas": 2277,
+      "cols": 16,
+      "fuente": "MIDAGRI Ganadero",
+      "nota": "Datos ganaderos de MIDAGRI limpios"
+    },
+    {
+      "archivo": "fao_food_price_clean.parquet",
+      "filas": 437,
+      "cols": 9,
+      "fuente": "FAO Food Price Index",
+      "nota": "Índice de precios de alimentos de la FAO limpios"
+    }
+  ],
+  "uso": "Input para UAIN1008V Tema 2 — Transformacion, SQL, KPIs y Esquema Estrella",
+  "formato": "Apache Parquet — leer con pd.read_parquet()",
+  "ruta_datos_limpios": "UAIN1008V_Tema1_GOYZUETA/datos_limpios/"
+}

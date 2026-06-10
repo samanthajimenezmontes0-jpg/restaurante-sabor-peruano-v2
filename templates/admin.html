@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel Admin</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+
+        <h2>Sabor Peruano</h2>
+
+        <a href="/admin">
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+        </a>
+
+        <a href="/productos">
+            <i class="fa-solid fa-utensils"></i>
+            Productos
+        </a>
+
+        <a href="/clientes">
+            <i class="fa-solid fa-users"></i>
+            Clientes
+        </a>
+
+        <a href="/servicios">
+            <i class="fa-solid fa-bell-concierge"></i>
+            Servicios
+        </a>
+
+        <a href="/logout">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Cerrar sesión
+        </a>
+
+    </aside>
+
+    <main class="admin-content">
+
+        <h1>Panel de Administración</h1>
+        <p>Gestiona tu restaurante desde aquí.</p>
+
+        <div class="dashboard-grid">
+
+            <a href="/productos" class="card">
+                <i class="fa-solid fa-utensils"></i>
+                <h2>Productos</h2>
+                <p>Administrar platos</p>
+            </a>
+
+            <a href="/clientes" class="card">
+                <i class="fa-solid fa-users"></i>
+                <h2>Clientes</h2>
+                <p>Administrar clientes</p>
+            </a>
+
+            <a href="/servicios" class="card">
+                <i class="fa-solid fa-bell-concierge"></i>
+                <h2>Servicios</h2>
+                <p>Administrar servicios</p>
+            </a>
+
+            <a href="/carrito" class="card">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <h2>Pedidos</h2>
+                <p>Ver pedidos</p>
+            </a>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

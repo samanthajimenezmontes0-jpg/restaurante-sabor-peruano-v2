@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Servicio</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- FontAwesome (te faltaba esto) -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="pagina">
+
+    <h1>Editar Servicio</h1>
+
+    <form action="/actualizar_servicio/{{ servicio[0] }}" method="POST">
+
+        <input type="text" name="nombre" value="{{ servicio[1] }}" required>
+        <input type="number" name="precio" value="{{ servicio[2] }}" required>
+
+        <button type="submit">Guardar</button>
+
+    </form>
+
+    <br>
+
+    <!-- BOTÓN VOLVER CORRECTO -->
+    <a href="/servicios">
+        <button type="button">
+            <i class="fa-solid fa-arrow-left"></i> Volver
+        </button>
+    </a>
+
+</div>
+
+</body>
+</html>

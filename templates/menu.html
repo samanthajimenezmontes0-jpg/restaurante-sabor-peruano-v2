@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Menú - Sabor Peruano</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">SABOR PERUANO</div>
+
+        <a href="/">Inicio</a>
+        <a href="/menu">Menú</a>
+        <a href="/promociones">Promociones</a>
+        <a href="/contacto">Contacto</a>
+        <a href="/login">Iniciar Sesión</a>
+
+        <a href="#" class="carrito">🛒</a>
+    </nav>
+
+    <!-- 🔥 BANNER (MISMO DEL INICIO) -->
+    <section class="banner">
+
+        <div class="overlay">
+
+            <div class="banner-texto">
+
+                <h2>Bienvenido a</h2>
+
+                <h1>
+                    RESTAURANTE <br>
+                    <span>SABOR PERUANO</span>
+                </h1>
+
+                <p>Disfruta la mejor comida peruana</p>
+
+                <a href="/menu" class="btn-menu">
+                    VER MENÚ
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TITULO -->
+    <h1 class="titulo-menu">Nuestro Menú</h1>
+    <p class="subtitulo-menu">Disfruta de nuestros platos más deliciosos</p>
+
+    <!-- CONTENEDOR -->
+    <div class="contenedor">
+
+        <!-- PLATOS -->
+        <div class="plato">
+            <img src="{{ url_for('static', filename='img/lomo.jpg') }}">
+            <h2>Lomo Saltado</h2>
+            <p>Delicioso plato criollo</p>
+            <h3>S/25.00</h3>
+            <button>Pedir</button>
+        </div>
+
+        <div class="plato">
+            <img src="{{ url_for('static', filename='img/ceviche.jpg') }}">
+            <h2>Ceviche</h2>
+            <p>Pescado fresco con limón</p>
+            <h3>S/30.00</h3>
+            <button>Pedir</button>
+        </div>
+
+        <div class="plato">
+            <img src="{{ url_for('static', filename='img/arroz con pollo.jpg') }}">
+            <h2>Arroz con Pollo</h2>
+            <p>Tradicional comida peruana</p>
+            <h3>S/20.00</h3>
+            <button>Pedir</button>
+        </div>
+
+        <div class="plato">
+            <img src="{{ url_for('static', filename='img/aji de gallina.jpg') }}">
+            <h2>Ají de Gallina</h2>
+            <p>Pollo en crema de ají amarillo</p>
+            <h3>S/22.00</h3>
+            <button>Pedir</button>
+        </div>
+
+        <div class="plato">
+            <img src="{{ url_for('static', filename='img/chaufa de pollo.jpg') }}">
+            <h2>Chaufa de Pollo</h2>
+            <p>Arroz salteado</p>
+            <h3>S/21.00</h3>
+            <button>Pedir</button>
+        </div>
+
+        <div class="plato">
+            <img src="{{ url_for('static', filename='img/tallarines verdes.jpg') }}">
+            <h2>Tallarines Verdes</h2>
+            <p>Pasta con salsa de albahaca</p>
+            <h3>S/20.00</h3>
+            <button>Pedir</button>
+        </div>
+
+        <div class="plato">
+            <img src="{{ url_for('static', filename='img/seco.jpg') }}">
+            <h2>Seco de Res</h2>
+            <p>Carne guisada con frejoles</p>
+            <h3>S/26.00</h3>
+            <button>Pedir</button>
+        </div>
+
+        <div class="plato">
+            <img src="{{ url_for('static', filename='img/cau cau.jpg') }}">
+            <h2>Cau Cau</h2>
+            <p>Guiso tradicional peruano</p>
+            <h3>S/22.00</h3>
+            <button>Pedir</button>
+        </div>
+
+        <div class="plato">
+            <img src="{{ url_for('static', filename='img/causa.jpeg') }}">
+            <h2>Causa Rellena</h2>
+            <p>Papa amarilla rellena de pollo</p>
+            <h3>S/18.00</h3>
+            <button>Pedir</button>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Restaurante Sabor Peruano</p>
+    </footer>
+
+</body>
+</html>

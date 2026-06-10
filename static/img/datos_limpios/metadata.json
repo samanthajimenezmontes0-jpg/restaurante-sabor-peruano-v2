@@ -1,0 +1,55 @@
+{
+  "laboratorio": "UAIN1008V_Tema1",
+  "alumno": "GOYZUETA",
+  "fecha": "2026-06-05",
+  "datasets": [
+    {
+      "dataset": "MIDAGRI - 07 Datos Agroindustriales 2010 - 2025",
+      "sector": "Agricultura / Agroindustria",
+      "publicado_por": "Ministerio de Desarrollo Agrario y Riego (MIDAGRI) - Perú",
+      "fuente_url": "https://www.datosabiertos.gob.pe/dataset/midagri-07-datos-agroindustriales-2010-2025-ministerio-de-desarrollo-agrario-y-riego",
+      "fecha_descarga": "2026-06-05",
+      "licencia": "Open Data Commons Attribution License (ODC-By) / Términos de uso del Estado Peruano",
+      "redistribucion": "Sí, con atribución",
+      "formato": "CSV / Excel (.xlsx)",
+      "periodo": "2010-2025",
+      "filas": 52
+    },
+    {
+      "dataset": "MIDAGRI - 01 Desarrollo Ganadero",
+      "sector": "Ganadería / Pecuario",
+      "publicado_por": "Ministerio de Desarrollo Agrario y Riego (MIDAGRI) - Perú",
+      "fuente_url": "https://www.datosabiertos.gob.pe/dataset/midagri-01-desarrollo-ganadero-ministerio-de-desarrollo-agrario-y-riego",
+      "fecha_descarga": "2026-06-05",
+      "licencia": "Open Data Commons Attribution License (ODC-By) / Términos de uso del Estado Peruano",
+      "redistribucion": "Sí, con atribución",
+      "formato": "Excel (.xlsx) / CSV",
+      "periodo": "Histórico (Diferentes rangos según tablas de precios y variables pecuarias)",
+      "filas": 2513
+    },
+    {
+      "dataset": "Índice de precios de los alimentos de la FAO (Food Price Index)",
+      "sector": "Economía alimentaria / Comercio internacional",
+      "publicado_por": "Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO)",
+      "fuente_url": "https://www.fao.org/worldfoodsituation/foodpricesindex/es/",
+      "fecha_descarga": "2026-06-05",
+      "licencia": "CC BY 3.0 IGO / CC BY 4.0 (Políticas de la FAO)",
+      "redistribucion": "Sí, con atribución",
+      "formato": "Excel (.xls) / CSV",
+      "periodo": "1990-2026 (Actualizado mensualmente)",
+      "filas": 437
+    },
+    {
+      "dataset": "Global Greenhouse Gas Emissions from Agriculture",
+      "sector": "Medio ambiente / Sostenibilidad agrícola",
+      "publicado_por": "Muhammad Aammar Tufail (Usuario en Kaggle, datos basados originalmente en la FAO)",
+      "fuente_url": "https://www.kaggle.com/datasets/muhammadaammartufail/global-greenhouse-gas-emissions-from-agriculture",
+      "fecha_descarga": "2026-06-05",
+      "licencia": "ODC Attribution License o CC BY 4.0 (Derivado de datos de libre uso de FAO)",
+      "redistribucion": "Sí, con atribución",
+      "formato": "CSV",
+      "periodo": "1990-2021",
+      "filas": 22216
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+﻿Fuente,Tabla,Campo,Tipo,PK_FK,Descripción,Ejemplo,Nulos_Esperados
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Domain Code,object,-,Columna Domain Code del dataset df_1 (Global GHG Emissions). Tipo original: object.,GT,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Domain,object,-,Columna Domain del dataset df_1 (Global GHG Emissions). Tipo original: object.,Emissions totals,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Area Code (M49),int64,-,Columna Area Code (M49) del dataset df_1 (Global GHG Emissions). Tipo original: int64.,4,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Area,object,PK,Primary Key component for Global GHG Emissions.,Afghanistan,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Element Code,int64,-,Columna Element Code del dataset df_1 (Global GHG Emissions). Tipo original: int64.,7225,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Element,object,PK,Primary Key component for Global GHG Emissions.,Emissions (CH4),No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Item Code,int64,-,Columna Item Code del dataset df_1 (Global GHG Emissions). Tipo original: int64.,6995,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Item,object,PK,Primary Key component for Global GHG Emissions.,Emissions on agricultural land,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Year Code,int64,-,Columna Year Code del dataset df_1 (Global GHG Emissions). Tipo original: int64.,1990,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Year,int64,PK,Primary Key component for Global GHG Emissions.,1990,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Source Code,int64,-,Columna Source Code del dataset df_1 (Global GHG Emissions). Tipo original: int64.,3050,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Source,object,-,Columna Source del dataset df_1 (Global GHG Emissions). Tipo original: object.,FAO TIER 1,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Unit,object,-,Columna Unit del dataset df_1 (Global GHG Emissions). Tipo original: object.,kt,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Value,float64,-,Columna Value del dataset df_1 (Global GHG Emissions). Tipo original: float64.,214.4467,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Flag,object,-,Columna Flag del dataset df_1 (Global GHG Emissions). Tipo original: object.,E,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Flag Description,object,-,Columna Flag Description del dataset df_1 (Global GHG Emissions). Tipo original: object.,Estimated value,No
+df_1 (Global GHG Emissions),df_1 (Global GHG Emissions),Note,float64,-,Columna Note del dataset df_1 (Global GHG Emissions). Tipo original: float64.,,Sí (100.0%)
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),ï»¿ACTIVIDAD PRODUCTIVA,object,PK,Primary Key component for MIDAGRI Agroindustriales.,PROCESAMIENTO DE ACEITES Y GRASAS,No
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),MATERIA PRIMA,object,PK,Primary Key component for MIDAGRI Agroindustriales.,Maiz amarillo duro,No
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),IMP_2023,float64,-,Columna IMP_2023 del dataset df_2 (MIDAGRI Agroindustriales). Tipo original: float64.,50493.0,Sí (3.8%)
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),IMP_2024p,float64,-,Columna IMP_2024p del dataset df_2 (MIDAGRI Agroindustriales). Tipo original: float64.,50333.0,Sí (3.8%)
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),VP_IMP_24_23,float64,-,Columna VP_IMP_24_23 del dataset df_2 (MIDAGRI Agroindustriales). Tipo original: float64.,-0.3,Sí (3.8%)
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),IMP_DIC_2023,float64,-,Columna IMP_DIC_2023 del dataset df_2 (MIDAGRI Agroindustriales). Tipo original: float64.,4390.0,Sí (3.8%)
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),IMP_DIC_2024p,float64,-,Columna IMP_DIC_2024p del dataset df_2 (MIDAGRI Agroindustriales). Tipo original: float64.,4200.0,Sí (3.8%)
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),VP_IMP_DIC_24_23,float64,-,Columna VP_IMP_DIC_24_23 del dataset df_2 (MIDAGRI Agroindustriales). Tipo original: float64.,-4.3,Sí (3.8%)
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),UMP_2023,float64,-,Columna UMP_2023 del dataset df_2 (MIDAGRI Agroindustriales). Tipo original: float64.,50398.0,Sí (3.8%)
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),UMP_2024p,float64,-,Columna UMP_2024p del dataset df_2 (MIDAGRI Agroindustriales). Tipo original: float64.,50120.0,Sí (3.8%)
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),VP_UMP_24_23,float64,-,Columna VP_UMP_24_23 del dataset df_2 (MIDAGRI Agroindustriales). Tipo original: float64.,-0.6,Sí (3.8%)
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),UMT_DIC_2023,float64,-,Columna UMT_DIC_2023 del dataset df_2 (MIDAGRI Agroindustriales). Tipo original: float64.,4378.0,Sí (3.8%)
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),UMP_DIC_2024p,float64,-,Columna UMP_DIC_2024p del dataset df_2 (MIDAGRI Agroindustriales). Tipo original: float64.,4200.0,Sí (3.8%)
+df_2 (MIDAGRI Agroindustriales),df_2 (MIDAGRI Agroindustriales),VP_UMP_DIC_24_23,float64,-,Columna VP_UMP_DIC_24_23 del dataset df_2 (MIDAGRI Agroindustriales). Tipo original: float64.,-4.1,Sí (3.8%)
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),FECHA_CORTE,int64,PK,Primary Key component for MIDAGRI Ganadero.,20230727,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),UBIGEO,int64,PK,Primary Key component for MIDAGRI Ganadero.,50201,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),DEPARTAMENTO,object,PK,Primary Key component for MIDAGRI Ganadero.,AYACUCHO,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),PROVINCIA,object,PK,Primary Key component for MIDAGRI Ganadero.,CANGALLO,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),DISTRITO,object,PK,Primary Key component for MIDAGRI Ganadero.,CANGALLO,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),NUM_IDE,int64,PK,Primary Key component for MIDAGRI Ganadero.,271162,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),NUM_IDEPRODUCTOR,int64,-,Columna NUM_IDEPRODUCTOR del dataset df_3 (MIDAGRI Ganadero). Tipo original: int64.,352060,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),FEC_NAC_PROD,int64,-,Columna FEC_NAC_PROD del dataset df_3 (MIDAGRI Ganadero). Tipo original: int64.,19590915,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),NUM_SUMHASIDENTIF,float64,-,Columna NUM_SUMHASIDENTIF del dataset df_3 (MIDAGRI Ganadero). Tipo original: float64.,0.5,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),NUM_SUMHASENPROCESO,float64,-,Columna NUM_SUMHASENPROCESO del dataset df_3 (MIDAGRI Ganadero). Tipo original: float64.,0.5,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),NUM_SUMHASPARASIEMBRA,float64,-,Columna NUM_SUMHASPARASIEMBRA del dataset df_3 (MIDAGRI Ganadero). Tipo original: float64.,0.5,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),NUM_SUMHASSEMBRADAS,float64,-,Columna NUM_SUMHASSEMBRADAS del dataset df_3 (MIDAGRI Ganadero). Tipo original: float64.,0.5,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),NUM_SUMSEMILLAS,int64,-,Columna NUM_SUMSEMILLAS del dataset df_3 (MIDAGRI Ganadero). Tipo original: int64.,50,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),NUM_LONGITUD,float64,-,Columna NUM_LONGITUD del dataset df_3 (MIDAGRI Ganadero). Tipo original: float64.,-74.128935,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),NUM_LATITUD,float64,-,Columna NUM_LATITUD del dataset df_3 (MIDAGRI Ganadero). Tipo original: float64.,-13.5539144,No
+df_3 (MIDAGRI Ganadero),df_3 (MIDAGRI Ganadero),TXT_ESTADO,object,-,Columna TXT_ESTADO del dataset df_3 (MIDAGRI Ganadero). Tipo original: object.,APROBADO POR DZ,No
+df_4 (FAO Food Price Index),df_4 (FAO Food Price Index),Date,datetime64[ns],PK,Primary Key for FAO Food Price Index (Month-Year).,1990-01-01 00:00:00,Sí (0.2%)
+df_4 (FAO Food Price Index),df_4 (FAO Food Price Index),Food Price Index,float64,-,Columna Food Price Index del dataset df_4 (FAO Food Price Index). Tipo original: float64.,64.4,Sí (0.2%)
+df_4 (FAO Food Price Index),df_4 (FAO Food Price Index),Meat,float64,-,Columna Meat del dataset df_4 (FAO Food Price Index). Tipo original: float64.,74.3,Sí (0.2%)
+df_4 (FAO Food Price Index),df_4 (FAO Food Price Index),Dairy,float64,-,Columna Dairy del dataset df_4 (FAO Food Price Index). Tipo original: float64.,53.5,Sí (0.2%)
+df_4 (FAO Food Price Index),df_4 (FAO Food Price Index),Cereals,float64,-,Columna Cereals del dataset df_4 (FAO Food Price Index). Tipo original: float64.,64.1,Sí (0.2%)
+df_4 (FAO Food Price Index),df_4 (FAO Food Price Index),Oils,float64,-,Columna Oils del dataset df_4 (FAO Food Price Index). Tipo original: float64.,44.59,Sí (0.2%)
+df_4 (FAO Food Price Index),df_4 (FAO Food Price Index),Sugar,float64,-,Columna Sugar del dataset df_4 (FAO Food Price Index). Tipo original: float64.,87.9,Sí (0.2%)
+df_4 (FAO Food Price Index),df_4 (FAO Food Price Index),Unnamed: 36,float64,-,Columna Unnamed: 36 del dataset df_4 (FAO Food Price Index). Tipo original: float64.,18.2225,Sí (99.8%)
+df_4 (FAO Food Price Index),df_4 (FAO Food Price Index),Unnamed: 65,float64,-,Columna Unnamed: 65 del dataset df_4 (FAO Food Price Index). Tipo original: float64.,65.45251348,Sí (32.0%)

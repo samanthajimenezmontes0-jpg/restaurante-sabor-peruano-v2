@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <nav>
+        
+        <a href="/">Inicio</a>
+        <a href="#menu">Menú</a>
+        <a href="/contacto">Contacto</a>
+        <a href="/login">Iniciar Sesión</a>
+        <a href="/carrito">🛒 Carrito</a>
+    </nav>
+
+    <div class="pagina">
+
+        <h1>🛒 Carrito de Compras</h1>
+
+        {% if carrito %}
+
+        <table class="tabla-carrito">
+
+            <tr>
+                <th>Plato</th>
+                <th>Precio</th>
+            </tr>
+
+            {% for item in carrito %}
+            <tr>
+                <td>{{ item.nombre }}</td>
+                <td>S/{{ item.precio }}</td>
+            </tr>
+            {% endfor %}
+
+        </table>
+        <div class="total-carrito">
+            Total a pagar: S/{{ carrito | sum(attribute='precio') }}
+        </div>
+
+        <h3>Total de productos: {{ carrito|length }}</h3>
+
+        {% else %}
+        <button class="pedido-btn">
+            Finalizar Pedido
+        </button>
+
+        <div class="plato">
+            <h2>No hay productos agregados</h2>
+            <p>Selecciona un plato del menú</p>
+        </div>
+
+        {% endif %}
+
+        <br>
+
+        <a href="/">
+            <button>🍽 Volver al menú</button>
+        </a>
+        <a href="/vaciar">
+            <button>🗑 Vaciar Carrito</button>
+        </a>
+
+    </div>
+
+</body>
+
+</html>

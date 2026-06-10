@@ -1,0 +1,26 @@
+LICENCIAS Y CONSIDERACIONES ÉTICAS — UAIN1008V Tema 1
+============================================================
+
+Fuente  : MIDAGRI - 07 Datos Agroindustriales 2010 - 2025
+Licencia: Open Data Commons Attribution License (ODC-By) / Términos de uso del Estado Peruano
+Uso     : Sí, con atribución
+Nota    : Considerar sensibilidad de datos geográficos o proyecciones.
+URL     : https://www.datosabiertos.gob.pe/dataset/midagri-07-datos-agroindustriales-2010-2025-ministerio-de-desarrollo-agrario-y-riego
+------------------------------------------------------------
+Fuente  : MIDAGRI - 01 Desarrollo Ganadero
+Licencia: Open Data Commons Attribution License (ODC-By) / Términos de uso del Estado Peruano
+Uso     : Sí, con atribución
+Nota    : Considerar sensibilidad de datos geográficos o proyecciones.
+URL     : https://www.datosabiertos.gob.pe/dataset/midagri-01-desarrollo-ganadero-ministerio-de-desarrollo-agrario-y-riego
+------------------------------------------------------------
+Fuente  : Índice de precios de los alimentos de la FAO (Food Price Index)
+Licencia: CC BY 3.0 IGO / CC BY 4.0 (Políticas de la FAO)
+Uso     : Sí, con atribución
+URL     : https://www.fao.org/worldfoodsituation/foodpricesindex/es/
+------------------------------------------------------------
+Fuente  : Global Greenhouse Gas Emissions from Agriculture
+Licencia: ODC Attribution License o CC BY 4.0 (Derivado de datos de libre uso de FAO)
+Uso     : Sí, con atribución
+Nota    : Emisiones estimadas, considerar limitaciones metodológicas.
+URL     : https://www.kaggle.com/datasets/muhammadaammartufail/global-greenhouse-gas-emissions-from-agriculture
+------------------------------------------------------------

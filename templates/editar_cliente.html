@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Cliente</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="pagina">
+
+    <h1>Editar Cliente</h1>
+
+    <form action="/actualizar_cliente/{{ cliente[0] }}" method="POST">
+
+        <input type="text" name="nombre" value="{{ cliente[1] }}" required>
+
+        <input type="text" name="telefono" value="{{ cliente[2] }}" required>
+
+        <button type="submit">
+            Guardar Cambios
+        </button>
+
+    </form>
+
+    <br>
+
+    <a href="/clientes">
+        <button type="button">
+            <i class="fa-solid fa-arrow-left"></i> Volver
+        </button>
+    </a>
+
+</div>
+
+</body>
+</html>
